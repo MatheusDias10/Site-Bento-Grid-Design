@@ -7,7 +7,7 @@ body {
     margin: 0;
     background: #F3F4F7;;
     color: #EFE6DA;
-    font-family: 'Inter', Arial, sans-serif;
+  font-family: Arial, sans-serif, "Times New Roman", serif;
     display: flex;
     flex-direction: column;
 }
@@ -47,6 +47,10 @@ a {
     display: flex;
     gap: 24px;
     justify-self: start; /* comeca os menus no comeco da coluna (logo apos logo) */
+}
+
+li {
+    list-style-type: none;
 }
 
 .menu a,
