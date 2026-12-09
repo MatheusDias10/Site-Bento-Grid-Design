@@ -49,9 +49,6 @@ a {
     justify-self: start; /* comeca os menus no comeco da coluna (logo apos logo) */
 }
 
-li {
-    list-style-type: none;
-}
 
 .menu a,
 .info a {
@@ -171,6 +168,8 @@ li {
     padding-bottom: 40px;  
 }
 
+
+
 .footer-logo img {
     height: 80px;
     width: auto;
@@ -191,7 +190,6 @@ li {
 }
 
 .rodape-coluna ul {
-    list-style: none;
 }
 
 
