@@ -4,7 +4,11 @@
 }
 
 body {
+<<<<<<< HEAD
+  font-family: Arial, sans-serif, "Times New Roman", serif;
+=======
   font-family: Arial, "Times New Roman", serif;
+>>>>>>> f39d6e8676fad2f06d0d77104545b806bb06e592
   color: #222;
   background: #f5f5f5;
   margin: 0;
