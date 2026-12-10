@@ -130,55 +130,14 @@ Apenas um navegador moderno. Para rodar localmente, use um servidor estático si
 
 O **News All** foi construído por quatro estudantes, cada um responsável por uma parte do site. A divisão permitiu que todos trabalhassem ao mesmo tempo sem mexer nos arquivos uns dos outros: cada pessoa ficou com suas páginas e seus arquivos CSS.
 
-<table align="center">
-  <tr>
-    <td align="center" width="260" valign="top">
-      <img src="Images/gustavo.jpg" width="120" alt="Foto de Gustavo"><br><br>
-      <b>Gustavo Oliveira da Silva</b><br>
-      <i>📰 Criação das matérias de notícias</i><br><br>
-      <sub>
-        Responsável pelo conteúdo do portal. Pesquisou os temas, escreveu os textos e montou as páginas das matérias, principalmente as de <b>saúde</b> (alimentação, Alzheimer e onda de calor).<br><br>
-        Estruturou cada matéria no formato jornalístico: manchete, título auxiliar, autoria, local e data, lide, corpo do texto, imagens com legenda e crédito, e uma <b>"Ficha rápida"</b> com o resumo.<br><br>
-        Também desenvolveu o HTML e o CSS de cada página, com um arquivo de estilo próprio por matéria, e colaborou com o Matheus nas notícias de entretenimento.
-      </sub><br><br>
-      <a href="https://github.com/USUARIO-GUSTAVO"><img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub do Gustavo"></a>
-    </td>
-    <td align="center" width="260" valign="top">
-      <img src="Images/joao.jpg" width="120" alt="Foto de João Pedro"><br><br>
-      <b>João Pedro Bashyo Perez</b><br>
-      <i>👥 Página "Conheça a Equipe"</i><br><br>
-      <sub>
-        Responsável por apresentar quem está por trás do portal. Criou a página <b>"Conheça a Equipe"</b> do zero, do HTML ao CSS.<br><br>
-        Reuniu as informações do grupo e escreveu os textos de apresentação, explicando como a equipe trabalha e de onde vêm as notícias publicadas.<br><br>
-        Montou os cards dos integrantes, cada um com foto, nome, função e descrição das atividades, e cuidou do alinhamento visual para manter o mesmo padrão do restante do site.
-      </sub><br><br>
-      <a href="https://github.com/USUARIO-JOAO"><img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub do João Pedro"></a>
-    </td>
-    <td align="center" width="260" valign="top">
-      <img src="Images/kaua.jpg" width="120" alt="Foto de Kauã"><br><br>
-      <b>Kauã Ribeiro Caldeira</b><br>
-      <i>🏠 Tela principal (home)</i><br><br>
-      <sub>
-        Responsável pela primeira impressão do site. Criou a <b>página inicial</b> com o layout <b>Bento Grid</b>: um card de destaque com a manchete principal, ao lado de uma coluna de manchetes secundárias.<br><br>
-        Desenvolveu os cards com imagem, etiqueta de categoria, título em fonte serifada e efeito de hover, além de definir os links que levam a cada matéria.<br><br>
-        Também ficou com as notícias de <b>gastronomia</b> (Kjolle, panetone e restaurante), cuidando do HTML e do CSS dessas páginas.
-      </sub><br><br>
-      <a href="https://github.com/DevKaua1"><img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub do Kauã"></a>
-    </td>
-    <td align="center" width="260" valign="top">
-      <img src="Images/matheus.jpg" width="120" alt="Foto de Matheus"><br><br>
-      <b>Matheus Silva Dias</b><br>
-      <i>🎨 Estilização da navbar e do footer</i><br><br>
-      <sub>
-        Responsável pelos componentes que aparecem em todas as páginas e dão identidade visual ao portal.<br><br>
-        Criou a <b>navbar</b> em grid de três colunas (menu, logo centralizada e links) e o <b>footer</b> em três colunas (marca, atalhos para as categorias e informações do site), definindo cores, espaçamentos e efeitos de hover.<br><br>
-        Orientou os colegas sobre como reaproveitar os dois componentes em suas páginas, garantindo um padrão único, e atuou nas notícias de <b>entretenimento</b> (GTA VI, Marvel e A Odisseia), junto com o Gustavo.
-      </sub><br><br>
-      <a href="https://github.com/USUARIO-MATHEUS"><img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub do Matheus"></a>
-    </td>
-  </tr>
-</table>
+## 👨‍💻 Autores
 
+| Integrante | Responsabilidade |
+|---|---|
+| <a href="https://github.com/OliveiraGustavo06"><b>Gustavo<br>Oliveira</b></a> | Criação das matérias de notícias: pesquisa, redação e montagem das páginas, com manchete, título auxiliar, autoria, lide, imagens com legenda e crédito e "Ficha rápida"; desenvolvimento das matérias de saúde (`alimentacao.html`, `alzheimer.html` e `ondaCalor.html`) e colaboração nas de entretenimento, com o CSS de cada página |
+| <a href="https://github.com/pedroj-dev"><b>João Pedro<br>Bashyo</b></a> | Página "Conheça a Equipe" (`conheca-equipe.html` e `conheca-equipe.css`): organização das informações do grupo, textos de apresentação e cards dos integrantes com foto, nome, função e descrição das atividades |
+| <a href="https://github.com/DevKaua1"><b>Kauã<br>Ribeiro</b></a> | Tela principal (`main.html` e `main.css`): layout Bento Grid com card de destaque e coluna de manchetes secundárias, cards com imagem, etiqueta de categoria e efeito de hover, links para as matérias; desenvolvimento das matérias de gastronomia (Kjolle, panetone e restaurante) |
+| <a href="https://github.com/MatheusDias10"><b>Matheus<br>Dias</b></a> | Estilização da navbar e do footer: navbar em grid de três colunas e footer em três colunas, com cores, espaçamentos e efeitos de hover, reaproveitados em todas as páginas; colaboração nas matérias de entretenimento (GTA VI, Marvel e A Odisseia) |
 <br>
 
 Responsável pela primeira impressão do site: a home, onde o leitor escolhe o que ler.
